@@ -1,5 +1,5 @@
-# XMX01-Binary-Quiz-Trainer
-Firmware ESP32 untuk alat peraga edukasi XMX-01 Binary Quiz Trainer
+# XMX01-Binary-Console-Game
+Firmware ESP32 untuk alat peraga edukasi XMX-01 Binary Console Game
 # XMX-01: Binary Quiz Trainer (ESP32)
 
 Firmware untuk alat peraga edukasi interaktif konversi bilangan biner 8-bit ke desimal berbasis mikrokontroler **ESP32** dengan tampilan ganda (**LCD 16x2** dan **OLED SSD1306**).
